@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="259px" height="184px" viewBox="0 0 259 184" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50 (54983) - http://www.bohemiancoding.com/sketch -->
+    <title>icon/2</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-0.017791411%" y1="49.9103004%" x2="100.060429%" y2="49.9103004%" id="linearGradient-1">
+            <stop stop-color="#FCAF17" offset="49.26%"></stop>
+            <stop stop-color="#FFF6E6" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="design" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Advantages" transform="translate(-248.000000, -1211.000000)">
+            <g id="icon/2" transform="translate(235.000000, 1163.000000)">
+                <g id="2" transform="translate(13.125000, 48.125000)">
+                    <path d="M129.308333,183.26 C200.180274,183.26 257.633333,142.455232 257.633333,92.12 C257.633333,41.7847679 200.180274,0.98 129.308333,0.98 C58.4363928,0.98 0.983333333,41.7847679 0.983333333,92.12 C0.983333333,142.455232 58.4363928,183.26 129.308333,183.26 Z" id="Oval" stroke="#FCAF17" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,2.24"></path>
+                    <g id="Group" transform="translate(49.166667, 9.800000)">
+                        <ellipse id="Oval" fill="#FCAF17" fill-rule="nonzero" cx="80.1416667" cy="77.175" rx="80.1416667" ry="57.085"></ellipse>
+                        <rect id="Rectangle-path" fill="#FCAF17" fill-rule="nonzero" x="0" y="57.575" width="160.529167" height="19.6"></rect>
+                        <ellipse id="Oval" fill="url(#linearGradient-1)" fill-rule="nonzero" cx="80.1416667" cy="57.575" rx="80.1416667" ry="57.085"></ellipse>
+                        <ellipse id="Oval" stroke="#FFFFFF" stroke-width="1.12" cx="80.1416667" cy="57.575" rx="67.85" ry="48.265"></ellipse>
+                    </g>
+                    <path d="M146.7625,67.865 C142.583333,70.315 135.208333,74.235 129.8,77.175 C125.866667,79.38 119.966667,79.87 116.770833,77.91 L95.6291667,66.15 C92.6791667,64.68 93.4166667,61.985 96.8583333,60.27 L115.541667,50.47 C119.229167,48.51 125.375,48.51 128.325,50.225 L137.420833,55.37 C137.666667,55.615 138.158333,55.615 138.65,55.37 L148.975,50.715 C151.679167,49.49 155.858333,49.49 158.316667,50.96 C159.545833,51.695 159.3,52.675 158.070833,53.41 C148.975,57.575 147.745833,60.515 149.466667,63.455 C149.958333,64.925 148.975,66.64 146.7625,67.865 Z" id="Shape" fill="#FFFFFF" fill-rule="nonzero"></path>
+                    <path d="M128.570833,84.525 L130.291667,85.505 C132.504167,86.73 136.683333,86.485 139.141667,84.77 L158.316667,72.765 C160.283333,71.54 160.283333,69.58 158.316667,68.6 L156.841667,67.865 C154.875,66.885 151.679167,66.885 149.7125,67.865 L129.308333,79.38 C126.604167,80.85 126.358333,83.3 128.570833,84.525 Z" id="Shape" fill="#FFFFFF" fill-rule="nonzero"></path>
+                    <ellipse id="Oval" stroke="#FFFFFF" stroke-width="1.12" fill="#FCAF17" fill-rule="nonzero" cx="225.675" cy="152.39" rx="28.2708333" ry="28.175"></ellipse>
+                    <path d="M229.3625,148.225 L229.3625,140.63 L221.495833,140.63 L221.495833,148.225 C221.495833,148.225 221.495833,148.47 221.495833,148.47 L214.366667,163.17 C214.120833,163.66 214.6125,164.15 215.104167,164.15 L235.754167,164.15 C236.245833,164.15 236.7375,163.66 236.491667,163.17 L229.3625,148.47 C229.3625,148.47 229.3625,148.47 229.3625,148.225 Z" id="Shape" fill="#FFFFFF" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,190 @@
+.block1 {
+    background: rgb(240,110,11);
+    background: linear-gradient(34deg, rgba(240,110,11,1) 0%, rgba(236,137,15,1) 34%, rgba(221,15,15,1) 100%);
+    height: 800px;
+}
+
+.block2 {
+    margin-top: -200px;
+}
+
+.block3 {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.p-about {
+    font-size: 2rem;
+    font-weight: 100;
+}
+
+.card {
+    box-shadow: 0 0 10px #a49898c9;
+}
+
+.b2-text {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.b3-text {
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.col-md-4.d-flex.align-items-center {
+    height: 400px;
+    line-height: 2rem;
+}
+
+.bg-light {
+    --bs-bg-opacity: 1;
+    background-color: #fff0 !important;
+}
+
+.logo{
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 5px;
+    margin-right: 25px;
+    box-shadow: 0px 0px 10px #0b0b0b;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 5px;
+    border-block-end: double #00000057;
+}
+
+.fon {
+    width: 120%;
+}
+
+.bt-login {
+    background: #d03410;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: aliceblue;
+    box-shadow: 0 0 15px;
+}
+
+.card-img-top {
+    width: 80px;
+}
+
+footer {
+    margin-top: 20px;
+    background: #262525;
+}
+
+.list-group {
+    color: #fff;
+    line-height: 2rem;
+}
+
+.creax {
+    background: #060606;
+    padding: 10px;
+    color: #fff;
+}
+
+.bt-login:hover {
+    color: white;
+    background: #62605f;
+}
+
+.alert.alert-danger.alert-dismissible {
+    position: absolute;
+    right: 10px;
+    top: 90px;
+    z-index: 999;
+}
+
+.alert.alert-success.alert-dismissible {
+    position: absolute;
+    right: 10px;
+    top: 90px;
+    z-index: 999;
+}
+
+.foot-menu {
+    color: white;
+}
+
+.list-group-item>b {
+    color: #000;
+}
+
+.list-group-item>.float-right {
+    color: #000;
+}
+
+.list-group-item>.float-right:hover {
+    color: #000;
+}
+
+.title-a{
+    border-block-end: none;
+}
+
+.cotacts_url {
+    font-size: 50px;
+    color: white;
+    margin: 10px;
+}
+
+.contacts_url {
+    display: flex;
+    align-items: center;
+}
+
+.cotacts_url:hover {
+    color: #e3410f;
+}
+
+@media only screen and (max-width: 600px) {
+    .col-md-3, .col-md-6, .col-md-4{
+        width: 90%;
+        margin-bottom: 15px !important;
+    }
+    .block2 {
+        margin-top: 50px;
+    }
+
+    .block1 {
+        height: auto;
+    }
+    .col-md-4.d-flex.align-items-center {
+        height: 300px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .card-body.p-0 {
+        overflow-x: auto;
+    }
+
+    .fon {
+        width: 100%;
+    }
+
+    .d-block {
+        width: 80% !important;
+        margin: auto;
+    }
+
+    .col-md-6.d-flex.align-items-center {
+        margin: auto;
+    }
+}
